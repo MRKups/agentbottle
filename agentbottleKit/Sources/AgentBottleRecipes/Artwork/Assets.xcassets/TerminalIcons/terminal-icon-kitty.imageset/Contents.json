@@ -1,0 +1,18 @@
+{
+  "images" : [
+    {
+      "filename" : "terminal-icon-kitty.png",
+      "idiom" : "mac",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "terminal-icon-kitty@2x.png",
+      "idiom" : "mac",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

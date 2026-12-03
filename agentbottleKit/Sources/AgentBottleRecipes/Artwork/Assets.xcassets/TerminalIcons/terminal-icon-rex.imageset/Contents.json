@@ -1,0 +1,18 @@
+{
+  "images" : [
+    {
+      "filename" : "terminal-icon-rex.png",
+      "idiom" : "mac",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "terminal-icon-rex@2x.png",
+      "idiom" : "mac",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

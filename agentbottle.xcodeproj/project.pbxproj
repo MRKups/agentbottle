@@ -1,0 +1,1012 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F99100100000000000000001 /* Helpers/connect-helper/ConnectWorkflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100090000000000000001 /* Helpers/connect-helper/ConnectWorkflow.swift */; };
+		F99100200000000000000001 /* agentbottle/Features/System/SystemPrerequisite.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000001 /* agentbottle/Features/System/SystemPrerequisite.swift */; };
+		F99100200000000000000002 /* agentbottle/Features/System/SystemPrerequisiteChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000002 /* agentbottle/Features/System/SystemPrerequisiteChecker.swift */; };
+		F99100200000000000000005 /* agentbottle/Features/Catalog/RecipeCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000004 /* agentbottle/Features/Catalog/RecipeCatalog.swift */; };
+		F99100200000000000000007 /* AgentBottleContracts in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B3 /* AgentBottleContracts */; };
+		F99100200000000000000008 /* AgentBottleContracts in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B3 /* AgentBottleContracts */; };
+		F99100200000000000000009 /* agentbottle/App/WorkspaceAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000006 /* agentbottle/App/WorkspaceAction.swift */; };
+		F99100200000000000000010 /* agentbottle/App/WorkspaceActionRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000007 /* agentbottle/App/WorkspaceActionRouter.swift */; };
+		F99100200000000000000011 /* agentbottle/App/AlertableError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000008 /* agentbottle/App/AlertableError.swift */; };
+		F99100200000000000000012 /* agentbottle/App/GracefulQuitWorkflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000009 /* agentbottle/App/GracefulQuitWorkflow.swift */; };
+		F99100200000000000000013 /* agentbottle/App/AppTerminationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000010 /* agentbottle/App/AppTerminationController.swift */; };
+		F99100200000000000000014 /* agentbottle/App/WorkspaceStorageRecoveryController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000011 /* agentbottle/App/WorkspaceStorageRecoveryController.swift */; };
+		F99100200000000000000015 /* agentbottle/Platform/ObservationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000012 /* agentbottle/Platform/ObservationController.swift */; };
+		F99100200000000000000016 /* agentbottle/App/Route.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000013 /* agentbottle/App/Route.swift */; };
+		F99100200000000000000017 /* agentbottle/App/SidebarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000014 /* agentbottle/App/SidebarViewController.swift */; };
+		F99100200000000000000018 /* agentbottle/App/MainSplitViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000015 /* agentbottle/App/MainSplitViewController.swift */; };
+		F99100200000000000000023 /* AgentBottleContracts in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B3 /* AgentBottleContracts */; };
+		F99100200000000000000024 /* AgentBottleRecipes in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B4 /* AgentBottleRecipes */; };
+		F99100200000000000000025 /* AgentBottleRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B5 /* AgentBottleRuntime */; };
+		F99100200000000000000027 /* AgentBottleCore in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B7 /* AgentBottleCore */; };
+		F99100200000000000000028 /* AgentBottleRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B5 /* AgentBottleRuntime */; };
+		F99100200000000000000031 /* agentbottle/Components/PageScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000021 /* agentbottle/Components/PageScrollView.swift */; };
+		F99100200000000000000032 /* agentbottle/Components/PageSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000022 /* agentbottle/Components/PageSectionView.swift */; };
+		F99100200000000000000033 /* agentbottle/Components/KeyValueSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000023 /* agentbottle/Components/KeyValueSectionView.swift */; };
+		F99100200000000000000034 /* agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000024 /* agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift */; };
+		F99100200000000000000035 /* agentbottle/Features/Workspaces/TimeoutSheetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000025 /* agentbottle/Features/Workspaces/TimeoutSheetViewController.swift */; };
+		F99100200000000000000041 /* agentbottle/Components/PathHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000031 /* agentbottle/Components/PathHelper.swift */; };
+		F99100200000000000000042 /* agentbottle/Components/ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000032 /* agentbottle/Components/ActionButton.swift */; };
+		F99100200000000000000043 /* agentbottle/Components/ObservableDetailController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000033 /* agentbottle/Components/ObservableDetailController.swift */; };
+		F99100200000000000000044 /* agentbottle/Platform/AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000034 /* agentbottle/Platform/AppSettings.swift */; };
+		F99100200000000000000045 /* agentbottle/Platform/DesktopEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000035 /* agentbottle/Platform/DesktopEffects.swift */; };
+		F99100200000000000000046 /* agentbottle/Platform/RecipeIconStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000036 /* agentbottle/Platform/RecipeIconStore.swift */; };
+		F99100200000000000000047 /* agentbottle/Platform/MacTerminalLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000037 /* agentbottle/Platform/MacTerminalLauncher.swift */; };
+		F99100200000000000000048 /* agentbottle/Features/Catalog/CatalogPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000038 /* agentbottle/Features/Catalog/CatalogPresentation.swift */; };
+		F99100200000000000000049 /* agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000039 /* agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift */; };
+		F99100200000000000000050 /* agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000040 /* agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift */; };
+		F99100200000000000000051 /* agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000041 /* agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift */; };
+		F99100200000000000000052 /* agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000042 /* agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift */; };
+		F99100200000000000000053 /* agentbottle/App/MainWindowToolbarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000043 /* agentbottle/App/MainWindowToolbarController.swift */; };
+		F99100200000000000000061 /* agentbottle/Platform/AccessibilityDisplayPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000051 /* agentbottle/Platform/AccessibilityDisplayPreferences.swift */; };
+		F99100200000000000000062 /* agentbottle/Components/AppKitViewHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000052 /* agentbottle/Components/AppKitViewHelpers.swift */; };
+		F99100200000000000000063 /* agentbottle/Components/EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000053 /* agentbottle/Components/EmptyStateView.swift */; };
+		F99100200000000000000064 /* agentbottle/Components/TwoColumnCardGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000054 /* agentbottle/Components/TwoColumnCardGridView.swift */; };
+		F99100200000000000000065 /* agentbottle/Components/LogTranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000055 /* agentbottle/Components/LogTranscriptView.swift */; };
+		F99100200000000000000066 /* agentbottle/Components/RecipePresentationComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000056 /* agentbottle/Components/RecipePresentationComponents.swift */; };
+		F99100200000000000000067 /* agentbottle/Features/Terminals/TerminalsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000057 /* agentbottle/Features/Terminals/TerminalsViewController.swift */; };
+		F99100200000000000000068 /* agentbottle/Features/System/SystemViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000058 /* agentbottle/Features/System/SystemViewController.swift */; };
+		F99100200000000000000069 /* agentbottle/Components/WrapFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000059 /* agentbottle/Components/WrapFlowView.swift */; };
+		F99100200000000000000070 /* agentbottle/Features/Catalog/RecipeDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000060 /* agentbottle/Features/Catalog/RecipeDetailViewController.swift */; };
+		F99100200000000000000071 /* agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000061 /* agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift */; };
+		F99100200000000000000072 /* agentbottle/Features/Workspaces/WorkspaceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000062 /* agentbottle/Features/Workspaces/WorkspaceCardView.swift */; };
+		F99100200000000000000073 /* agentbottle/Features/Settings/SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000063 /* agentbottle/Features/Settings/SettingsViewController.swift */; };
+		F99100200000000000000074 /* agentbottle/Features/Settings/AppReleaseChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000064 /* agentbottle/Features/Settings/AppReleaseChecker.swift */; };
+		F99100200000000000000075 /* agentbottle/Features/Catalog/CatalogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000065 /* agentbottle/Features/Catalog/CatalogViewController.swift */; };
+		F99100200000000000000076 /* agentbottle/Features/Catalog/RecipeEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99100190000000000000066 /* agentbottle/Features/Catalog/RecipeEditorViewController.swift */; };
+		F99100300000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F99100290000000000000001 /* Assets.xcassets */; };
+		F99100300000000000000002 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = F99100290000000000000002 /* LICENSE */; };
+		FF131AB53003AEF6003142B2 /* agentbottleKit in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B2 /* agentbottleKit */; };
+		FF131AB53003AEF6003142B3 /* AgentBottleContracts in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B3 /* AgentBottleContracts */; };
+		FF131AB53003AEF6003142B4 /* AgentBottleRecipes in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B4 /* AgentBottleRecipes */; };
+		FF131AB53003AEF6003142B5 /* AgentBottleRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B5 /* AgentBottleRuntime */; };
+		FF131AB53003AEF6003142B6 /* AgentBottleStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B6 /* AgentBottleStorage */; };
+		FF131AB53003AEF6003142B7 /* AgentBottleCore in Frameworks */ = {isa = PBXBuildFile; productRef = FF131AB43003AEF6003142B7 /* AgentBottleCore */; };
+		FFC802010001000000000001 /* agentbottle in CopyFiles */ = {isa = PBXBuildFile; fileRef = FFC801010001000000000001 /* agentbottle */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F99100110000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FFB1014A2FE6C5DD00DF0181 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FFC801030001000000000001;
+			remoteInfo = "connect-helper";
+		};
+		FF9575C53006512F004E319F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FFB1014A2FE6C5DD00DF0181 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FFC801030001000000000001;
+			remoteInfo = "connect-helper";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FFC802020001000000000001 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+				FFC802010001000000000001 /* agentbottle in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F99100010000000000000001 /* agentbottleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = agentbottleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F99100010000000000000002 /* connect-helperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "connect-helperTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F99100090000000000000001 /* Helpers/connect-helper/ConnectWorkflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Helpers/connect-helper/ConnectWorkflow.swift"; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000001 /* agentbottle/Features/System/SystemPrerequisite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/System/SystemPrerequisite.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000002 /* agentbottle/Features/System/SystemPrerequisiteChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/System/SystemPrerequisiteChecker.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000004 /* agentbottle/Features/Catalog/RecipeCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Catalog/RecipeCatalog.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000006 /* agentbottle/App/WorkspaceAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/WorkspaceAction.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000007 /* agentbottle/App/WorkspaceActionRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/WorkspaceActionRouter.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000008 /* agentbottle/App/AlertableError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/AlertableError.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000009 /* agentbottle/App/GracefulQuitWorkflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/GracefulQuitWorkflow.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000010 /* agentbottle/App/AppTerminationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/AppTerminationController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000011 /* agentbottle/App/WorkspaceStorageRecoveryController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/WorkspaceStorageRecoveryController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000012 /* agentbottle/Platform/ObservationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/ObservationController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000013 /* agentbottle/App/Route.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/Route.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000014 /* agentbottle/App/SidebarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/SidebarViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000015 /* agentbottle/App/MainSplitViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/MainSplitViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000021 /* agentbottle/Components/PageScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/PageScrollView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000022 /* agentbottle/Components/PageSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/PageSectionView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000023 /* agentbottle/Components/KeyValueSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/KeyValueSectionView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000024 /* agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000025 /* agentbottle/Features/Workspaces/TimeoutSheetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/TimeoutSheetViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000031 /* agentbottle/Components/PathHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/PathHelper.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000032 /* agentbottle/Components/ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/ActionButton.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000033 /* agentbottle/Components/ObservableDetailController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/ObservableDetailController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000034 /* agentbottle/Platform/AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/AppSettings.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000035 /* agentbottle/Platform/DesktopEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/DesktopEffects.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000036 /* agentbottle/Platform/RecipeIconStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/RecipeIconStore.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000037 /* agentbottle/Platform/MacTerminalLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/MacTerminalLauncher.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000038 /* agentbottle/Features/Catalog/CatalogPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Catalog/CatalogPresentation.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000039 /* agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift"; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000040 /* agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000041 /* agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000042 /* agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000043 /* agentbottle/App/MainWindowToolbarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/App/MainWindowToolbarController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000051 /* agentbottle/Platform/AccessibilityDisplayPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Platform/AccessibilityDisplayPreferences.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000052 /* agentbottle/Components/AppKitViewHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/AppKitViewHelpers.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000053 /* agentbottle/Components/EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/EmptyStateView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000054 /* agentbottle/Components/TwoColumnCardGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/TwoColumnCardGridView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000055 /* agentbottle/Components/LogTranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/LogTranscriptView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000056 /* agentbottle/Components/RecipePresentationComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/RecipePresentationComponents.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000057 /* agentbottle/Features/Terminals/TerminalsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Terminals/TerminalsViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000058 /* agentbottle/Features/System/SystemViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/System/SystemViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000059 /* agentbottle/Components/WrapFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Components/WrapFlowView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000060 /* agentbottle/Features/Catalog/RecipeDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Catalog/RecipeDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000061 /* agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000062 /* agentbottle/Features/Workspaces/WorkspaceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Workspaces/WorkspaceCardView.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000063 /* agentbottle/Features/Settings/SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Settings/SettingsViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000064 /* agentbottle/Features/Settings/AppReleaseChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Settings/AppReleaseChecker.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000065 /* agentbottle/Features/Catalog/CatalogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Catalog/CatalogViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100190000000000000066 /* agentbottle/Features/Catalog/RecipeEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agentbottle/Features/Catalog/RecipeEditorViewController.swift; sourceTree = SOURCE_ROOT; };
+		F99100290000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = agentbottleKit/Sources/AgentBottleRecipes/Artwork/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		F99100290000000000000002 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = SOURCE_ROOT; };
+		F99100290000000000000003 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = SOURCE_ROOT; };
+		FFB101522FE6C5DD00DF0181 /* agentbottle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = agentbottle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFC801010001000000000001 /* agentbottle */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = agentbottle; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F99100020000000000000001 /* agentbottleTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = agentbottleTests;
+			sourceTree = "<group>";
+		};
+		F99100020000000000000002 /* Helpers/connect-helperTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Helpers/connect-helperTests";
+			sourceTree = "<group>";
+		};
+		FFB101542FE6C5DD00DF0181 /* agentbottle */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = agentbottle;
+			sourceTree = "<group>";
+		};
+		FFC801020001000000000001 /* Helpers/connect-helper */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Helpers/connect-helper";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F99100050000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100200000000000000023 /* AgentBottleContracts in Frameworks */,
+				F99100200000000000000024 /* AgentBottleRecipes in Frameworks */,
+				F99100200000000000000025 /* AgentBottleRuntime in Frameworks */,
+				F99100200000000000000027 /* AgentBottleCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F99100050000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100200000000000000007 /* AgentBottleContracts in Frameworks */,
+				F99100200000000000000028 /* AgentBottleRuntime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFB1014F2FE6C5DD00DF0181 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF131AB53003AEF6003142B2 /* agentbottleKit in Frameworks */,
+				FF131AB53003AEF6003142B3 /* AgentBottleContracts in Frameworks */,
+				FF131AB53003AEF6003142B4 /* AgentBottleRecipes in Frameworks */,
+				FF131AB53003AEF6003142B5 /* AgentBottleRuntime in Frameworks */,
+				FF131AB53003AEF6003142B6 /* AgentBottleStorage in Frameworks */,
+				FF131AB53003AEF6003142B7 /* AgentBottleCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFC801050001000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100200000000000000008 /* AgentBottleContracts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F99100180000000000000001 /* Testable App Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F99100190000000000000001 /* agentbottle/Features/System/SystemPrerequisite.swift */,
+				F99100190000000000000002 /* agentbottle/Features/System/SystemPrerequisiteChecker.swift */,
+				F99100190000000000000004 /* agentbottle/Features/Catalog/RecipeCatalog.swift */,
+				F99100190000000000000006 /* agentbottle/App/WorkspaceAction.swift */,
+				F99100190000000000000007 /* agentbottle/App/WorkspaceActionRouter.swift */,
+				F99100190000000000000008 /* agentbottle/App/AlertableError.swift */,
+				F99100190000000000000011 /* agentbottle/App/WorkspaceStorageRecoveryController.swift */,
+				F99100190000000000000012 /* agentbottle/Platform/ObservationController.swift */,
+				F99100190000000000000013 /* agentbottle/App/Route.swift */,
+				F99100190000000000000014 /* agentbottle/App/SidebarViewController.swift */,
+				F99100190000000000000015 /* agentbottle/App/MainSplitViewController.swift */,
+				F99100190000000000000021 /* agentbottle/Components/PageScrollView.swift */,
+				F99100190000000000000022 /* agentbottle/Components/PageSectionView.swift */,
+				F99100190000000000000023 /* agentbottle/Components/KeyValueSectionView.swift */,
+				F99100190000000000000024 /* agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift */,
+				F99100190000000000000025 /* agentbottle/Features/Workspaces/TimeoutSheetViewController.swift */,
+				F99100190000000000000031 /* agentbottle/Components/PathHelper.swift */,
+				F99100190000000000000032 /* agentbottle/Components/ActionButton.swift */,
+				F99100190000000000000033 /* agentbottle/Components/ObservableDetailController.swift */,
+				F99100190000000000000034 /* agentbottle/Platform/AppSettings.swift */,
+				F99100190000000000000035 /* agentbottle/Platform/DesktopEffects.swift */,
+				F99100190000000000000036 /* agentbottle/Platform/RecipeIconStore.swift */,
+				F99100190000000000000037 /* agentbottle/Platform/MacTerminalLauncher.swift */,
+				F99100190000000000000038 /* agentbottle/Features/Catalog/CatalogPresentation.swift */,
+				F99100190000000000000065 /* agentbottle/Features/Catalog/CatalogViewController.swift */,
+				F99100190000000000000066 /* agentbottle/Features/Catalog/RecipeEditorViewController.swift */,
+				F99100190000000000000039 /* agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift */,
+				F99100190000000000000040 /* agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift */,
+				F99100190000000000000041 /* agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift */,
+				F99100190000000000000042 /* agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift */,
+				F99100190000000000000043 /* agentbottle/App/MainWindowToolbarController.swift */,
+				F99100190000000000000051 /* agentbottle/Platform/AccessibilityDisplayPreferences.swift */,
+				F99100190000000000000052 /* agentbottle/Components/AppKitViewHelpers.swift */,
+				F99100190000000000000053 /* agentbottle/Components/EmptyStateView.swift */,
+				F99100190000000000000054 /* agentbottle/Components/TwoColumnCardGridView.swift */,
+				F99100190000000000000055 /* agentbottle/Components/LogTranscriptView.swift */,
+				F99100190000000000000056 /* agentbottle/Components/RecipePresentationComponents.swift */,
+				F99100190000000000000057 /* agentbottle/Features/Terminals/TerminalsViewController.swift */,
+				F99100190000000000000058 /* agentbottle/Features/System/SystemViewController.swift */,
+				F99100190000000000000059 /* agentbottle/Components/WrapFlowView.swift */,
+				F99100190000000000000060 /* agentbottle/Features/Catalog/RecipeDetailViewController.swift */,
+				F99100190000000000000061 /* agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift */,
+				F99100190000000000000062 /* agentbottle/Features/Workspaces/WorkspaceCardView.swift */,
+				F99100190000000000000063 /* agentbottle/Features/Settings/SettingsViewController.swift */,
+				F99100190000000000000064 /* agentbottle/Features/Settings/AppReleaseChecker.swift */,
+			);
+			name = "Testable App Sources";
+			sourceTree = "<group>";
+		};
+		FF63DEF6301BD3210074909A /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F99100090000000000000001 /* Helpers/connect-helper/ConnectWorkflow.swift */,
+				F99100190000000000000009 /* agentbottle/App/GracefulQuitWorkflow.swift */,
+				F99100190000000000000010 /* agentbottle/App/AppTerminationController.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		FFB101492FE6C5DD00DF0181 = {
+			isa = PBXGroup;
+			children = (
+				FFB101542FE6C5DD00DF0181 /* agentbottle */,
+				F99100290000000000000001 /* Assets.xcassets */,
+				F99100290000000000000002 /* LICENSE */,
+				F99100290000000000000003 /* Version.xcconfig */,
+				FFC801020001000000000001 /* Helpers/connect-helper */,
+				F99100020000000000000001 /* agentbottleTests */,
+				F99100180000000000000001 /* Testable App Sources */,
+				F99100020000000000000002 /* Helpers/connect-helperTests */,
+				FFB101532FE6C5DD00DF0181 /* Products */,
+				FF63DEF6301BD3210074909A /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		FFB101532FE6C5DD00DF0181 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FFB101522FE6C5DD00DF0181 /* agentbottle.app */,
+				FFC801010001000000000001 /* agentbottle */,
+				F99100010000000000000001 /* agentbottleTests.xctest */,
+				F99100010000000000000002 /* connect-helperTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F99100030000000000000001 /* agentbottleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F99100080000000000000001 /* Build configuration list for PBXNativeTarget "agentbottleTests" */;
+			buildPhases = (
+				F99100040000000000000001 /* Sources */,
+				F99100050000000000000001 /* Frameworks */,
+				F99100060000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F99100020000000000000001 /* agentbottleTests */,
+			);
+			name = agentbottleTests;
+			packageProductDependencies = (
+				FF131AB43003AEF6003142B3 /* AgentBottleContracts */,
+				FF131AB43003AEF6003142B4 /* AgentBottleRecipes */,
+				FF131AB43003AEF6003142B5 /* AgentBottleRuntime */,
+				FF131AB43003AEF6003142B7 /* AgentBottleCore */,
+			);
+			productName = agentbottleTests;
+			productReference = F99100010000000000000001 /* agentbottleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F99100030000000000000002 /* connect-helperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F99100080000000000000002 /* Build configuration list for PBXNativeTarget "connect-helperTests" */;
+			buildPhases = (
+				F99100040000000000000002 /* Sources */,
+				F99100050000000000000002 /* Frameworks */,
+				F99100060000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F99100120000000000000002 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F99100020000000000000002 /* Helpers/connect-helperTests */,
+			);
+			name = "connect-helperTests";
+			packageProductDependencies = (
+				FF131AB43003AEF6003142B3 /* AgentBottleContracts */,
+				FF131AB43003AEF6003142B5 /* AgentBottleRuntime */,
+			);
+			productName = "connect-helperTests";
+			productReference = F99100010000000000000002 /* connect-helperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FFB101512FE6C5DD00DF0181 /* agentbottle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFB1015D2FE6C5DD00DF0181 /* Build configuration list for PBXNativeTarget "agentbottle" */;
+			buildPhases = (
+				FFB1014E2FE6C5DD00DF0181 /* Sources */,
+				FFB1014F2FE6C5DD00DF0181 /* Frameworks */,
+				FFB101502FE6C5DD00DF0181 /* Resources */,
+				FFC802020001000000000001 /* CopyFiles */,
+				FFC802040001000000000001 /* Inject Git Commit */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FFC802030001000000000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FFB101542FE6C5DD00DF0181 /* agentbottle */,
+			);
+			name = agentbottle;
+			packageProductDependencies = (
+				FF131AB43003AEF6003142B2 /* agentbottleKit */,
+				FF131AB43003AEF6003142B3 /* AgentBottleContracts */,
+				FF131AB43003AEF6003142B4 /* AgentBottleRecipes */,
+				FF131AB43003AEF6003142B5 /* AgentBottleRuntime */,
+				FF131AB43003AEF6003142B6 /* AgentBottleStorage */,
+				FF131AB43003AEF6003142B7 /* AgentBottleCore */,
+			);
+			productName = agentbottle;
+			productReference = FFB101522FE6C5DD00DF0181 /* agentbottle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FFC801030001000000000001 /* connect-helper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFC801080001000000000001 /* Build configuration list for PBXNativeTarget "connect-helper" */;
+			buildPhases = (
+				FFC801040001000000000001 /* Sources */,
+				FFC801050001000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FFC801020001000000000001 /* Helpers/connect-helper */,
+			);
+			name = "connect-helper";
+			packageProductDependencies = (
+				FF131AB43003AEF6003142B3 /* AgentBottleContracts */,
+			);
+			productName = agentbottle;
+			productReference = FFC801010001000000000001 /* agentbottle */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FFB1014A2FE6C5DD00DF0181 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					F99100030000000000000001 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					F99100030000000000000002 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					FFB101512FE6C5DD00DF0181 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					FFC801030001000000000001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = FFB1014D2FE6C5DD00DF0181 /* Build configuration list for PBXProject "agentbottle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FFB101492FE6C5DD00DF0181;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FF131AB33003AEF6003142B2 /* XCLocalSwiftPackageReference "agentbottleKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FFB101532FE6C5DD00DF0181 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFB101512FE6C5DD00DF0181 /* agentbottle */,
+				FFC801030001000000000001 /* connect-helper */,
+				F99100030000000000000001 /* agentbottleTests */,
+				F99100030000000000000002 /* connect-helperTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F99100060000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F99100060000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFB101502FE6C5DD00DF0181 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100300000000000000001 /* Assets.xcassets in Resources */,
+				F99100300000000000000002 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		FFC802040001000000000001 /* Inject Git Commit */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Inject Git Commit";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nCOMMIT=unknown\nif [ -e \"$SRCROOT/.git\" ]; then\n  COMMIT=\"$(git -C \"$SRCROOT\" rev-parse --verify HEAD)\"\n  if [ -n \"$(git -C \"$SRCROOT\" status --porcelain --untracked-files=all)\" ]; then\n    COMMIT=\"${COMMIT}-dirty\"\n  fi\nfi\nPLIST=\"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"\n/usr/libexec/PlistBuddy -c \"Set :AgentBottleGitCommit $COMMIT\" \"$PLIST\" 2>/dev/null || /usr/libexec/PlistBuddy -c \"Add :AgentBottleGitCommit string $COMMIT\" \"$PLIST\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F99100040000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100200000000000000001 /* agentbottle/Features/System/SystemPrerequisite.swift in Sources */,
+				F99100200000000000000002 /* agentbottle/Features/System/SystemPrerequisiteChecker.swift in Sources */,
+				F99100200000000000000005 /* agentbottle/Features/Catalog/RecipeCatalog.swift in Sources */,
+				F99100200000000000000009 /* agentbottle/App/WorkspaceAction.swift in Sources */,
+				F99100200000000000000010 /* agentbottle/App/WorkspaceActionRouter.swift in Sources */,
+				F99100200000000000000011 /* agentbottle/App/AlertableError.swift in Sources */,
+				F99100200000000000000012 /* agentbottle/App/GracefulQuitWorkflow.swift in Sources */,
+				F99100200000000000000013 /* agentbottle/App/AppTerminationController.swift in Sources */,
+				F99100200000000000000014 /* agentbottle/App/WorkspaceStorageRecoveryController.swift in Sources */,
+				F99100200000000000000015 /* agentbottle/Platform/ObservationController.swift in Sources */,
+				F99100200000000000000016 /* agentbottle/App/Route.swift in Sources */,
+				F99100200000000000000017 /* agentbottle/App/SidebarViewController.swift in Sources */,
+				F99100200000000000000018 /* agentbottle/App/MainSplitViewController.swift in Sources */,
+				F99100200000000000000031 /* agentbottle/Components/PageScrollView.swift in Sources */,
+				F99100200000000000000032 /* agentbottle/Components/PageSectionView.swift in Sources */,
+				F99100200000000000000033 /* agentbottle/Components/KeyValueSectionView.swift in Sources */,
+				F99100200000000000000034 /* agentbottle/Features/Workspaces/WorkspaceActionMenuBuilder.swift in Sources */,
+				F99100200000000000000035 /* agentbottle/Features/Workspaces/TimeoutSheetViewController.swift in Sources */,
+				F99100200000000000000041 /* agentbottle/Components/PathHelper.swift in Sources */,
+				F99100200000000000000042 /* agentbottle/Components/ActionButton.swift in Sources */,
+				F99100200000000000000043 /* agentbottle/Components/ObservableDetailController.swift in Sources */,
+				F99100200000000000000044 /* agentbottle/Platform/AppSettings.swift in Sources */,
+				F99100200000000000000045 /* agentbottle/Platform/DesktopEffects.swift in Sources */,
+				F99100200000000000000046 /* agentbottle/Platform/RecipeIconStore.swift in Sources */,
+				F99100200000000000000047 /* agentbottle/Platform/MacTerminalLauncher.swift in Sources */,
+				F99100200000000000000048 /* agentbottle/Features/Catalog/CatalogPresentation.swift in Sources */,
+				F99100200000000000000075 /* agentbottle/Features/Catalog/CatalogViewController.swift in Sources */,
+				F99100200000000000000076 /* agentbottle/Features/Catalog/RecipeEditorViewController.swift in Sources */,
+				F99100200000000000000049 /* agentbottle/Features/Workspaces/WorkspaceState+AppKit.swift in Sources */,
+				F99100200000000000000050 /* agentbottle/Features/Workspaces/WorkspaceRecipeTileView.swift in Sources */,
+				F99100200000000000000051 /* agentbottle/Features/Workspaces/WorkspaceBuildLogSheetController.swift in Sources */,
+				F99100200000000000000052 /* agentbottle/Features/Workspaces/WorkspaceDetailViewController.swift in Sources */,
+				F99100200000000000000053 /* agentbottle/App/MainWindowToolbarController.swift in Sources */,
+				F99100200000000000000061 /* agentbottle/Platform/AccessibilityDisplayPreferences.swift in Sources */,
+				F99100200000000000000062 /* agentbottle/Components/AppKitViewHelpers.swift in Sources */,
+				F99100200000000000000063 /* agentbottle/Components/EmptyStateView.swift in Sources */,
+				F99100200000000000000064 /* agentbottle/Components/TwoColumnCardGridView.swift in Sources */,
+				F99100200000000000000065 /* agentbottle/Components/LogTranscriptView.swift in Sources */,
+				F99100200000000000000066 /* agentbottle/Components/RecipePresentationComponents.swift in Sources */,
+				F99100200000000000000067 /* agentbottle/Features/Terminals/TerminalsViewController.swift in Sources */,
+				F99100200000000000000068 /* agentbottle/Features/System/SystemViewController.swift in Sources */,
+				F99100200000000000000069 /* agentbottle/Components/WrapFlowView.swift in Sources */,
+				F99100200000000000000070 /* agentbottle/Features/Catalog/RecipeDetailViewController.swift in Sources */,
+				F99100200000000000000071 /* agentbottle/Features/Workspaces/CreateWorkspaceSheetViewController.swift in Sources */,
+				F99100200000000000000072 /* agentbottle/Features/Workspaces/WorkspaceCardView.swift in Sources */,
+				F99100200000000000000073 /* agentbottle/Features/Settings/SettingsViewController.swift in Sources */,
+				F99100200000000000000074 /* agentbottle/Features/Settings/AppReleaseChecker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F99100040000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99100100000000000000001 /* Helpers/connect-helper/ConnectWorkflow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFB1014E2FE6C5DD00DF0181 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFC801040001000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F99100120000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FFC801030001000000000001 /* connect-helper */;
+			targetProxy = F99100110000000000000002 /* PBXContainerItemProxy */;
+		};
+		FFC802030001000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FFC801030001000000000001 /* connect-helper */;
+			targetProxy = FF9575C53006512F004E319F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F99100070000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mrk.agentbottleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F99100070000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mrk.agentbottleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F99100070000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mrk.agentbottle.connect-helperTests";
+				PRODUCT_MODULE_NAME = connect_helperTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F99100070000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mrk.agentbottle.connect-helperTests";
+				PRODUCT_MODULE_NAME = connect_helperTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FFB1015B2FE6C5DD00DF0181 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FFB1015C2FE6C5DD00DF0181 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		FFB1015E2FE6C5DD00DF0181 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F99100290000000000000003 /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "agentBottle uses Apple Events to open and control your terminal application so you can launch coding tools inside Workspaces with a single click.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Michał Kupś";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.michalkups.agentbottle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FFB1015F2FE6C5DD00DF0181 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F99100290000000000000003 /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = packaging/macos/agentbottle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "agentBottle uses Apple Events to open and control your terminal application so you can launch coding tools inside Workspaces with a single click.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Michał Kupś";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.michalkups.agentbottle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FFC801060001000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_MODULE_NAME = connect_helper;
+				PRODUCT_NAME = agentbottle;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FFC801070001000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_MODULE_NAME = connect_helper;
+				PRODUCT_NAME = agentbottle;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F99100080000000000000001 /* Build configuration list for PBXNativeTarget "agentbottleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F99100070000000000000001 /* Debug */,
+				F99100070000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F99100080000000000000002 /* Build configuration list for PBXNativeTarget "connect-helperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F99100070000000000000003 /* Debug */,
+				F99100070000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FFB1014D2FE6C5DD00DF0181 /* Build configuration list for PBXProject "agentbottle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFB1015B2FE6C5DD00DF0181 /* Debug */,
+				FFB1015C2FE6C5DD00DF0181 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FFB1015D2FE6C5DD00DF0181 /* Build configuration list for PBXNativeTarget "agentbottle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFB1015E2FE6C5DD00DF0181 /* Debug */,
+				FFB1015F2FE6C5DD00DF0181 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FFC801080001000000000001 /* Build configuration list for PBXNativeTarget "connect-helper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFC801060001000000000001 /* Debug */,
+				FFC801070001000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		FF131AB33003AEF6003142B2 /* XCLocalSwiftPackageReference "agentbottleKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = agentbottleKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FF131AB43003AEF6003142B2 /* agentbottleKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = agentbottleKit;
+		};
+		FF131AB43003AEF6003142B3 /* AgentBottleContracts */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentBottleContracts;
+		};
+		FF131AB43003AEF6003142B4 /* AgentBottleRecipes */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentBottleRecipes;
+		};
+		FF131AB43003AEF6003142B5 /* AgentBottleRuntime */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentBottleRuntime;
+		};
+		FF131AB43003AEF6003142B6 /* AgentBottleStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentBottleStorage;
+		};
+		FF131AB43003AEF6003142B7 /* AgentBottleCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentBottleCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FFB1014A2FE6C5DD00DF0181 /* Project object */;
+}
